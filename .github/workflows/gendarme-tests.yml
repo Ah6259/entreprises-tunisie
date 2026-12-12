@@ -1,0 +1,125 @@
+# GENDARME 1 (sans IA) — kit commun « gendarme des tests », copié tel quel dans chaque site (ne pas modifier ici).
+# Un robot ne modifie JAMAIS un test directement sur main : il propose sa réparation sur une branche
+# « entretien-tests/... ». Quand les tests de cette branche passent, ce gendarme vérifie que la réparation
+# n'affaiblit rien. Si tout est bon, il pose la marque « gendarme-ok/... » ; le GENDARME 2 (robot IA séparé,
+# routine « gendarme-ia-tests ») relit ensuite et fusionne. Si l'un des deux refuse : alerte à Ahmed.
+name: Gendarme des tests
+on:
+  workflow_run:
+    workflows: [Tests, tests]   # le nom varie selon les sites
+    types: [completed]
+  schedule:
+    - cron: "30 8 * * 1"        # ménage chaque lundi, après le gendarme IA (audit des robots du 10/10/2026 : chaque jour = inutile)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  gendarme:
+    if: github.event_name == 'workflow_run' && startsWith(github.event.workflow_run.head_branch, 'entretien-tests/')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          fetch-depth: 0
+      - name: Les tests de la branche passent-ils ?
+        if: github.event.workflow_run.conclusion != 'success'
+        run: |
+          echo "::error::Les tests échouent sur ${{ github.event.workflow_run.head_branch }} : réparation refusée."
+          exit 1
+      - name: La réparation n'affaiblit-elle rien ?
+        run: |
+          python3 - <<'PY'
+          import re, subprocess, sys
+          def git(*a): return subprocess.run(["git", *a], capture_output=True, encoding="utf8", check=True).stdout
+          base = git("merge-base", "origin/main", "HEAD").strip()
+          erreurs = []
+          # 1. Seuls les fichiers de test peuvent changer (jamais le site, jamais les robots GitHub), aucun fichier supprimé.
+          TEST = re.compile(r"^tools/(test[^/]*|sabotage[^/]*|[^/]*pannes[^/]*)$")
+          for ligne in git("diff", "--name-status", base, "HEAD").splitlines():
+              etat, *chemins = ligne.split("\t")
+              for c in chemins:
+                  if not TEST.match(c): erreurs.append(f"fichier hors tests modifié : {c}")
+              if etat.startswith("D"): erreurs.append(f"fichier de test supprimé : {chemins[0]}")
+          # 2. Aucune vérification, aucun sabotage, aucun scénario de panne en moins.
+          MOTIF = re.compile(r"\bcheck\(|\bassert\b|\bdef test_|@scenario\(|^\s*\[\s*[\"'`]", re.M)
+          for c in git("diff", "--name-only", base, "HEAD").splitlines():
+              if not TEST.match(c): continue
+              avant = len(MOTIF.findall(subprocess.run(["git", "show", f"{base}:{c}"], capture_output=True, encoding="utf8").stdout))
+              apres = len(MOTIF.findall(open(c, encoding="utf8").read()))
+              print(f"{c} : {avant} vérifications avant, {apres} après")
+              if apres < avant: erreurs.append(f"{c} : {avant - apres} vérification(s) en moins")
+          # 3. Le message doit annoncer un entretien des tests.
+          if not any(m.startswith("Entretien des tests") for m in git("log", "--format=%s", f"{base}..HEAD").splitlines()):
+              erreurs.append("aucun commit « Entretien des tests : … »")
+          for e in erreurs: print("::error::" + e)
+          sys.exit(1 if erreurs else 0)
+          PY
+      - name: Marque « gendarme-ok » pour le gendarme IA
+        run: |
+          b="${{ github.event.workflow_run.head_branch }}"
+          git push -f origin "HEAD:refs/heads/gendarme-ok/${b#entretien-tests/}"
+  # MÉNAGE (les robots du cloud ne peuvent pas supprimer de branche, essai du 08/10/2026) : réparation fusionnée →
+  # ses deux branches sont effacées ; marque non fusionnée → le gendarme IA l'a refusée : la marque est retirée et la
+  # branche entretien-tests reste (le gendarme IA la signale chaque jour à Ahmed tant qu'elle existe).
+  # 02/12/2026 : le ménage n'avait JAMAIS rien supprimé (refname:strip=3 donnait « gendarme-ok/<x> » au lieu de « <x> »)
+  # et finissait VERT. Désormais : noms lus par le préfixe complet, toute erreur = robot ROUGE, et un AUTO-TEST
+  # (faux dépôt avec une branche fusionnée, une marque refusée, une marque récente) passe AVANT le vrai ménage :
+  # si le ménage ne fait plus son travail, le robot sonne rouge au lieu de se taire.
+  # Test local du même code : python3 "gendarme des tests/test_menage.py" (projets-ahmed).
+  menage:
+    if: github.event_name != 'workflow_run'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Menage des branches d'entretien (auto-test puis vrai menage)
+        run: |
+          set -euo pipefail
+          # Noms des branches SANS leur préfixe (jamais « strip=N » : un N faux ne voyait aucune branche).
+          noms() { git for-each-ref --format='%(refname)' "refs/remotes/origin/$1/" | sed "s#^refs/remotes/origin/$1/##"; }
+          menage() {
+            local limite ref date_marque
+            limite=$(date -u -d 'today 07:00' +%s)
+            for ref in $(noms gendarme-ok); do
+              if git show-ref -q --verify "refs/remotes/origin/entretien-tests/$ref" && git merge-base --is-ancestor "origin/entretien-tests/$ref" origin/main; then
+                echo "fusionnée : $ref"; git push origin --delete "entretien-tests/$ref" "gendarme-ok/$ref"
+              else
+                date_marque=$(git log -1 --format=%ct "refs/remotes/origin/gendarme-ok/$ref")
+                if [ "$date_marque" -lt "$limite" ]; then
+                  echo "refusée par le gendarme IA : $ref"; git push origin --delete "gendarme-ok/$ref"
+                else
+                  echo "posée après le passage du gendarme IA : $ref (relue demain)"
+                fi
+              fi
+            done
+            git fetch -q origin --prune
+            for ref in $(noms entretien-tests); do
+              if git merge-base --is-ancestor "origin/entretien-tests/$ref" origin/main; then
+                echo "déjà fusionnée : $ref"; git push origin --delete "entretien-tests/$ref"
+              fi
+            done
+          }
+          # ---- AUTO-TEST sur un faux dépôt ----
+          ici=$(pwd); t=$(mktemp -d); git init -q --bare -b main "$t/origin.git"; git clone -q "$t/origin.git" "$t/w"; cd "$t/w"
+          git config user.name test; git config user.email test@example.invalid
+          c() { GIT_COMMITTER_DATE="@$1 +0000" GIT_AUTHOR_DATE="@$1 +0000" git commit -q --allow-empty -m "$2"; }
+          vieux=$(( $(date -u +%s) - 3*86400 )); futur=$(( $(date -u +%s) + 86400 ))
+          c "$vieux" base; git push -q origin HEAD:main
+          git checkout -q -b a; c "$vieux" a; git push -q origin HEAD:entretien-tests/fusionnee HEAD:gendarme-ok/fusionnee HEAD:main
+          git checkout -q main; git reset -q --hard origin/main
+          git checkout -q -b b; c "$vieux" b; git push -q origin HEAD:entretien-tests/refusee HEAD:gendarme-ok/refusee
+          git checkout -q -b d; c "$futur" d; git push -q origin HEAD:entretien-tests/recente HEAD:gendarme-ok/recente
+          git checkout -q main; git push -q origin main:entretien-tests/vide-fusionnee
+          git fetch -q origin --prune; menage; cd "$ici"
+          reste=$(git --git-dir="$t/origin.git" for-each-ref --format='%(refname:short)' refs/heads/ | sort | tr '\n' ' ')
+          attendu="entretien-tests/recente entretien-tests/refusee gendarme-ok/recente main "
+          if [ "$reste" != "$attendu" ]; then
+            echo "::error::AUTO-TEST DU MÉNAGE RATÉ : il reste « $reste », attendu « $attendu »"; exit 1
+          fi
+          echo "Auto-test du ménage : OK"; rm -rf "$t"
+          # ---- VRAI MÉNAGE ----
+          menage

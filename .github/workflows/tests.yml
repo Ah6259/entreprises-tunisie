@@ -1,0 +1,33 @@
+# Tests à chaque modification du site (e-mail GitHub à Ahmed si un test échoue).
+name: tests
+# Audit des robots du 10/10/2026 : pas de tests pour un envoi qui ne change que des notes (.md) ; un nouvel envoi annule le précédent.
+on:
+  push:
+    branches: [main, "entretien-tests/**"]
+    paths-ignore: ["**.md"]
+  workflow_dispatch:
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read      # audit de sécurité du 16/10/2026 : ce robot ne fait que lire
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60   # 11/12/2026 : test du site de Professionnels > 15 min depuis le doublement des fiches (robot coupé 3 fois le 10/12) ; + construction
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: npm install --no-save --no-package-lock jsdom
+      # 11/12/2026 (robot rouge : données INNORPI envoyées sans les pages) : les pages sont refaites ici à partir des données envoyées
+      # avant le test (rien n'est publié par ce robot) ; des données envoyées seules ne rendent plus le test rouge
+      - name: Pages refaites a partir des donnees
+        run: node tools/construire.mjs
+      - run: node tools/test_site.mjs
+      - name: Listes officielles sans reseau (INNORPI jamais de gerant, etat des listes)
+        run: python3 tools/test_manuels.py && python3 tools/test_innorpi.py && python3 tools/nombres_lies.py --test && python3 tools/test_ordres_etat.py && python3 tools/cloudflare_pages.py --test && python3 tools/cloudflare_pages.py --controle
+      # Visiteur simulé (règle générale du 18/10/2026) : téléphone de 390 px dans Chrome, recherches par nom / gouvernorat / métier,
+      # une fiche ouverte (tools/scenarios-visiteur.json, fabriqué par construire.mjs) : signale les problèmes AVANT le visiteur réel.
+      - name: Visiteur simule
+        run: python3 tools/visiteur_simule.py

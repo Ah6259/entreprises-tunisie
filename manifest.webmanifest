@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "Entreprises Tunisie — annuaire",
+  "short_name": "Entreprises TN",
+  "description": "Annuaire gratuit des entreprises en Tunisie : grossistes, fournisseurs, import-export, industrie, BTP. Adresse et itinéraire par gouvernorat.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "fr",
+  "dir": "auto",
+  "theme_color": "#1F4E79",
+  "background_color": "#F4F7FA",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

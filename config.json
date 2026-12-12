@@ -1,0 +1,784 @@
+{
+  "id": "entreprises-tunisie",
+  "url": "https://entreprises.clicvia.com/",
+  "nom": {
+    "fr": "Entreprises Tunisie — annuaire",
+    "ar": "الشركات في تونس — دليل"
+  },
+  "court": {
+    "fr": "Entreprises TN",
+    "ar": "الشركات في تونس"
+  },
+  "sous_titre": {
+    "fr": "Annuaire gratuit · français et arabe",
+    "ar": "دليل مجاني · بالعربية والفرنسية"
+  },
+  "titre_accueil": {
+    "fr": "Annuaire des entreprises Tunisie : grossistes, fournisseurs",
+    "ar": "دليل الشركات في تونس: تجار الجملة والمزودون"
+  },
+  "intro": {
+    "fr": "Annuaire gratuit des entreprises en Tunisie : grossistes, grossistes alimentaires, fournisseurs, import-export, industrie, BTP et services. Adresse du siège et itinéraire, gouvernorat par gouvernorat, d'après le registre du commerce. Sans inscription.",
+    "ar": "دليل مجاني للشركات في تونس: تجار الجملة، تجار الجملة للمواد الغذائية، المزودون، التوريد والتصدير، الصناعة، البناء والخدمات. عنوان المقر والطريق، ولاية بولاية، حسب السجل التجاري. دون تسجيل."
+  },
+  "description": "Annuaire gratuit des entreprises en Tunisie : grossistes, fournisseurs, import-export, industrie, BTP. Adresse et itinéraire par gouvernorat.",
+  "couleur": "#1F4E79",
+  "couleur_fonce": "#143553",
+  "couleur_claire": "#E4EDF6",
+  "schema": "LocalBusiness",
+  "metiers": [
+    {
+      "id": "grossiste",
+      "osm": [],
+      "fr": "Grossiste",
+      "fr_pl": "Grossistes",
+      "ar": "تاجر جملة",
+      "ar_pl": "تجار الجملة",
+      "mots": "grossiste gros vente en gros distributeur dépôt جملة تاجر جملة بالجملة",
+      "icone_tabler": "truck-delivery",
+      "photo": {
+        "fichier": "assets/metiers-photos/grossiste.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Photo d'illustration : grossistes",
+          "ar": "صورة توضيحية: تجار الجملة"
+        },
+        "auteur": "U.S. Department of Agriculture",
+        "licence": "Public domain",
+        "licence_url": "https://commons.wikimedia.org/wiki/File:A_warehouse_full_of_USAID_goods_-_20110826-FS-LSC-0046_-_Flickr_-_USDAgov.jpg",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=17801787"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel",
+      "soigne": {
+        "fr": "Grossistes en Tunisie : sociétés de vente en gros, dépôts et distributeurs. Trouvez un grossiste près de chez vous, gouvernorat par gouvernorat, avec l'adresse du siège, la source et l'itinéraire.",
+        "ar": "تجار الجملة في تونس: شركات البيع بالجملة والمستودعات والموزعون. اعثر على تاجر جملة قريب منك، ولاية بولاية، مع عنوان المقر والمصدر والطريق."
+      }
+    },
+    {
+      "id": "grossiste-alimentaire",
+      "osm": [],
+      "fr": "Grossiste alimentaire",
+      "fr_pl": "Grossistes alimentaires",
+      "ar": "تاجر جملة للمواد الغذائية",
+      "ar_pl": "تجار الجملة للمواد الغذائية",
+      "mots": "grossiste alimentaire produits alimentaires boissons eaux épicerie en gros مواد غذائية بالجملة مشروبات مياه",
+      "icone_tabler": "basket",
+      "photo": {
+        "fichier": "assets/metiers-photos/grossiste-alimentaire.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Photo d'illustration : épices et produits du terroir",
+          "ar": "صورة توضيحية: التوابل ومنتجات الجهة"
+        },
+        "auteur": "Cimoi",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=6900520"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel",
+      "soigne": {
+        "fr": "Grossistes alimentaires en Tunisie : produits alimentaires, eaux et boissons en gros. Trouvez un grossiste alimentaire près de chez vous, gouvernorat par gouvernorat, avec l'adresse et l'itinéraire.",
+        "ar": "تجار الجملة للمواد الغذائية في تونس: مواد غذائية ومياه ومشروبات بالجملة. اعثر على تاجر جملة قريب منك، ولاية بولاية، مع العنوان والطريق."
+      }
+    },
+    {
+      "id": "fournisseur",
+      "osm": [],
+      "fr": "Fournisseur",
+      "fr_pl": "Fournisseurs",
+      "ar": "مزود",
+      "ar_pl": "المزودون",
+      "mots": "fournisseur distributeur distribution approvisionnement مزود توزيع تزويد",
+      "icone_tabler": "building-warehouse",
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel",
+      "photo": {
+        "fichier": "assets/metiers-photos/fournisseur.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Entrepôt avec rayonnages de palettes",
+          "ar": "مستودع برفوف المنصات"
+        },
+        "auteur": "Axisadman",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=9436500"
+      },
+      "soigne": {
+        "fr": "Fournisseurs en Tunisie : sociétés de distribution et d'approvisionnement. Trouvez un fournisseur près de chez vous, gouvernorat par gouvernorat, avec l'adresse du siège et l'itinéraire.",
+        "ar": "المزودون في تونس: شركات التوزيع والتزويد. اعثر على مزود قريب منك، ولاية بولاية، مع عنوان المقر والطريق."
+      }
+    },
+    {
+      "id": "import-export",
+      "osm": [],
+      "fr": "Import-export",
+      "fr_pl": "Import-export",
+      "ar": "توريد وتصدير",
+      "ar_pl": "شركات التوريد والتصدير",
+      "mots": "import export importation exportation commerce international توريد تصدير تجارة دولية",
+      "icone_tabler": "ship",
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel",
+      "photo": {
+        "fichier": "assets/metiers-photos/import-export.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Conteneurs empilés dans un port de commerce",
+          "ar": "حاويات مكدسة في ميناء تجاري"
+        },
+        "auteur": "AgainErick",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=134181175"
+      },
+      "soigne": {
+        "fr": "Import-export en Tunisie : sociétés d'importation, d'exportation et de commerce international. Trouvez une société, gouvernorat par gouvernorat, avec l'adresse du siège et l'itinéraire.",
+        "ar": "التوريد والتصدير في تونس: شركات التوريد والتصدير والتجارة الدولية. اعثر على شركة، ولاية بولاية، مع عنوان المقر والطريق."
+      }
+    },
+    {
+      "id": "alimentation-generale",
+      "osm": [],
+      "fr": "Alimentation générale",
+      "fr_pl": "Alimentation générale",
+      "ar": "مواد غذائية",
+      "ar_pl": "شركات المواد الغذائية",
+      "mots": "alimentation produits alimentaires مواد غذائية",
+      "icone_tabler": "shopping-cart",
+      "photo": {
+        "fichier": "assets/metiers-photos/alimentation-generale.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Photo d'illustration : épiceries et alimentation générale",
+          "ar": "صورة توضيحية: العطّارة والمواد الغذائية"
+        },
+        "auteur": "Fares rjeibi",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=64032964"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel"
+    },
+    {
+      "id": "commerce-divers",
+      "osm": [
+        "office=company"
+      ],
+      "fr": "Commerce",
+      "fr_pl": "Sociétés de commerce",
+      "ar": "تجارة",
+      "ar_pl": "الشركات التجارية",
+      "mots": "commerce vente achat société commerciale بيع شراء تجارة",
+      "icone_tabler": "building-store",
+      "photo": {
+        "fichier": "assets/metiers-photos/commerce-divers.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Photo d'illustration : centres commerciaux",
+          "ar": "صورة توضيحية: المراكز التجارية"
+        },
+        "auteur": "Mohatatou",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=65222867"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel"
+    },
+    {
+      "id": "industrie",
+      "osm": [
+        "man_made=works"
+      ],
+      "fr": "Industrie",
+      "fr_pl": "Industries",
+      "ar": "صناعة",
+      "ar_pl": "المؤسسات الصناعية",
+      "mots": "industrie usine fabrication transformation صناعة مصنع تصنيع تحويل",
+      "icone_tabler": "building-factory-2",
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel",
+      "photo": {
+        "fichier": "assets/metiers-photos/industrie.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Machine-outil de fraisage dans une usine",
+          "ar": "آلة تفريز في مصنع"
+        },
+        "auteur": "Zjw0558",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=52573596"
+      }
+    },
+    {
+      "id": "textile-habillement",
+      "osm": [],
+      "fr": "Textile et habillement",
+      "fr_pl": "Textile et habillement",
+      "ar": "نسيج وملابس",
+      "ar_pl": "النسيج والملابس",
+      "mots": "textile confection habillement chaussures couture نسيج خياطة ملابس أحذية",
+      "icone_tabler": "needle-thread",
+      "photo": {
+        "fichier": "assets/metiers-photos/textile-habillement.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Une machine à coudre",
+          "ar": "آلة خياطة"
+        },
+        "auteur": "Gurdeepdali",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=79255139"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel"
+    },
+    {
+      "id": "maintenance-industrielle",
+      "osm": [],
+      "fr": "Maintenance industrielle",
+      "fr_pl": "Maintenance industrielle",
+      "ar": "صيانة صناعية",
+      "ar_pl": "الصيانة الصناعية",
+      "mots": "maintenance industrielle machines équipements صيانة آلات معدات",
+      "icone_tabler": "tool",
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel",
+      "photo": {
+        "fichier": "assets/metiers-photos/maintenance-industrielle.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Engrenages d'une machine industrielle",
+          "ar": "تروس آلة صناعية"
+        },
+        "auteur": "Harry Bond",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=168444390"
+      }
+    },
+    {
+      "id": "materiel-medical",
+      "osm": [],
+      "fr": "Matériel médical",
+      "fr_pl": "Matériel médical",
+      "ar": "معدات طبية",
+      "ar_pl": "المعدات الطبية",
+      "mots": "matériel médical paramédical équipement médical معدات طبية شبه طبية",
+      "icone_tabler": "first-aid-kit",
+      "photo": {
+        "fichier": "assets/metiers-photos/materiel-medical.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Photo d'illustration : matériel médical et appareils auditifs",
+          "ar": "صورة توضيحية: محلات المعدات الطبية"
+        },
+        "auteur": "Za3ini",
+        "licence": "CC0",
+        "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=142126149"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel"
+    },
+    {
+      "id": "cosmetique-parfumerie",
+      "osm": [],
+      "fr": "Cosmétique et parfumerie",
+      "fr_pl": "Cosmétique et parfumerie",
+      "ar": "تجميل وعطور",
+      "ar_pl": "مواد التجميل والعطور",
+      "mots": "cosmétique parfum parfumerie beauté تجميل عطور",
+      "icone_tabler": "perfume",
+      "photo": {
+        "fichier": "assets/metiers-photos/cosmetique-parfumerie.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Photo d'illustration : cosmétiques et parfumeries",
+          "ar": "صورة توضيحية: محلات العطورات والتجميل"
+        },
+        "auteur": "Krishna Chaitanya Velaga",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=50049974"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel"
+    },
+    {
+      "id": "meubles",
+      "osm": [],
+      "fr": "Meubles",
+      "fr_pl": "Meubles",
+      "ar": "أثاث",
+      "ar_pl": "الأثاث",
+      "mots": "meubles mobilier ameublement أثاث مفروشات",
+      "icone_tabler": "armchair",
+      "photo": {
+        "fichier": "assets/metiers-photos/meubles.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Photo d'illustration : magasins de meubles",
+          "ar": "صورة توضيحية: محلات الأثاث"
+        },
+        "auteur": "ShAfudi KWONGM",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=107331911"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel"
+    },
+    {
+      "id": "commerce-vetements",
+      "osm": [],
+      "fr": "Vêtements",
+      "fr_pl": "Commerce de vêtements",
+      "ar": "ملابس",
+      "ar_pl": "تجارة الملابس",
+      "mots": "vêtements prêt-à-porter habillement ملابس ألبسة",
+      "icone_tabler": "shirt",
+      "photo": {
+        "fichier": "assets/metiers-photos/commerce-vetements.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Photo d'illustration : magasins de vêtements",
+          "ar": "صورة توضيحية: محلات الملابس"
+        },
+        "auteur": "Hamed Gamaoun",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=95696387"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel"
+    },
+    {
+      "id": "entreprise-btp",
+      "osm": [
+        "office=construction_company",
+        "craft=builder"
+      ],
+      "fr": "Entreprise de BTP",
+      "fr_pl": "Entreprises de BTP",
+      "ar": "مقاولة بناء",
+      "ar_pl": "مقاولات البناء والأشغال",
+      "mots": "BTP bâtiment travaux publics construction entrepreneur مقاول أشغال بناء",
+      "icone_tabler": "crane",
+      "photo": {
+        "fichier": "assets/metiers-photos/entreprise-btp.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Photo d'illustration : maçons, carreleurs et marbriers",
+          "ar": "صورة توضيحية: البناؤون والجليزية والرخام"
+        },
+        "auteur": "Lahoucine Boukhanchouch",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=64400164"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel"
+    },
+    {
+      "id": "promoteur-immobilier",
+      "osm": [],
+      "fr": "Promoteur immobilier",
+      "fr_pl": "Promoteurs immobiliers",
+      "ar": "باعث عقاري",
+      "ar_pl": "الباعثون العقاريون",
+      "mots": "promoteur immobilier promotion immobilière logements باعث عقاري ترقية عقارية",
+      "icone_tabler": "building-skyscraper",
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel",
+      "photo": {
+        "fichier": "assets/metiers-photos/promoteur-immobilier.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Immeuble de logements en construction",
+          "ar": "عمارة سكنية في طور البناء"
+        },
+        "auteur": "Wiki.cullin",
+        "licence": "CC0",
+        "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=202368344"
+      }
+    },
+    {
+      "id": "materiaux-quincaillerie",
+      "osm": [],
+      "fr": "Matériaux et quincaillerie",
+      "fr_pl": "Matériaux et quincaillerie",
+      "ar": "مواد بناء وعقاقير",
+      "ar_pl": "مواد البناء والعقاقير",
+      "mots": "matériaux de construction quincaillerie peinture sanitaire مواد بناء عقاقير دهن",
+      "icone_tabler": "hammer",
+      "photo": {
+        "fichier": "assets/metiers-photos/materiaux-quincaillerie.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Photo d'illustration : quincailleries et drogueries",
+          "ar": "صورة توضيحية: محلات الخردوات والدروقري"
+        },
+        "auteur": "Pittigrilli",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=141390850"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel"
+    },
+    {
+      "id": "travaux-electricite",
+      "osm": [],
+      "fr": "Travaux d'électricité",
+      "fr_pl": "Entreprises d'électricité",
+      "ar": "أشغال كهرباء",
+      "ar_pl": "شركات الكهرباء",
+      "mots": "électricité travaux électriques installation كهرباء أشغال كهربائية",
+      "icone_tabler": "bolt",
+      "photo": {
+        "fichier": "assets/metiers-photos/travaux-electricite.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Tableau électrique avec ses disjoncteurs",
+          "ar": "لوحة كهربائية بقواطعها"
+        },
+        "auteur": "Dmitry G",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=11768173"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel"
+    },
+    {
+      "id": "nettoyage",
+      "osm": [
+        "craft=cleaning"
+      ],
+      "fr": "Nettoyage",
+      "fr_pl": "Sociétés de nettoyage",
+      "ar": "تنظيف",
+      "ar_pl": "شركات التنظيف",
+      "mots": "nettoyage propreté entretien تنظيف",
+      "icone_tabler": "spray",
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel",
+      "photo": {
+        "fichier": "assets/metiers-photos/nettoyage.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Brosses et seaux de nettoyage",
+          "ar": "فرش ودلاء للتنظيف"
+        },
+        "auteur": "Kolforn (Kolforn)",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=114291980"
+      }
+    },
+    {
+      "id": "transport-marchandises",
+      "osm": [
+        "office=logistics"
+      ],
+      "fr": "Transport de marchandises",
+      "fr_pl": "Transport de marchandises",
+      "ar": "نقل البضائع",
+      "ar_pl": "نقل البضائع",
+      "mots": "transport marchandises fret logistique camion نقل بضائع شحن",
+      "icone_tabler": "truck",
+      "photo": {
+        "fichier": "assets/metiers-photos/transport-marchandises.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Camion de déménagement ouvert, rempli de cartons et de meubles",
+          "ar": "شاحنة نقل أثاث مفتوحة مليئة بالكراتين والأثاث"
+        },
+        "auteur": "brownpau",
+        "licence": "CC BY 2.0",
+        "licence_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=50576123"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel"
+    },
+    {
+      "id": "centre-appel",
+      "osm": [],
+      "fr": "Centre d'appel",
+      "fr_pl": "Centres d'appel",
+      "ar": "مركز نداء",
+      "ar_pl": "مراكز النداء",
+      "mots": "centre d'appel call center relation client مركز نداء",
+      "icone_tabler": "headset",
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel",
+      "photo": {
+        "fichier": "assets/metiers-photos/centre-appel.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Casque téléphonique de centre d'appel",
+          "ar": "سماعة هاتف لمركز نداء"
+        },
+        "auteur": "Petiatil",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=12363644"
+      }
+    },
+    {
+      "id": "conseil",
+      "osm": [
+        "office=consulting"
+      ],
+      "fr": "Conseil et études",
+      "fr_pl": "Conseil et études",
+      "ar": "استشارات ودراسات",
+      "ar_pl": "الاستشارات والدراسات",
+      "mots": "conseil consulting études audit assistance technique استشارة دراسات تدقيق",
+      "icone_tabler": "presentation-analytics",
+      "photo": {
+        "fichier": "assets/metiers-photos/conseil.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Photo d'illustration : bureaux d'études et géomètres",
+          "ar": "صورة توضيحية: مكاتب الدراسات والمهندسون والمساحون"
+        },
+        "auteur": "Random Guy of the Century",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=32790671"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel"
+    },
+    {
+      "id": "publicite-evenementiel",
+      "osm": [],
+      "fr": "Publicité et événementiel",
+      "fr_pl": "Publicité et événementiel",
+      "ar": "إشهار وتظاهرات",
+      "ar_pl": "الإشهار والتظاهرات",
+      "mots": "publicité événementiel communication marketing إشهار تظاهرات اتصال",
+      "icone_tabler": "speakerphone",
+      "photo": {
+        "fichier": "assets/metiers-photos/publicite-evenementiel.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Photo d'illustration : agences de publicité et d'événementiel",
+          "ar": "صورة توضيحية: وكالات الإشهار والتظاهرات"
+        },
+        "auteur": "Tyler A. McNeil",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=105184063"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel"
+    },
+    {
+      "id": "entretien-vehicules",
+      "osm": [],
+      "fr": "Entretien de véhicules",
+      "fr_pl": "Entretien de véhicules",
+      "ar": "صيانة السيارات",
+      "ar_pl": "صيانة السيارات",
+      "mots": "entretien véhicules mécanique réparation auto صيانة سيارات ميكانيك",
+      "icone_tabler": "car-garage",
+      "photo": {
+        "fichier": "assets/metiers-photos/entretien-vehicules.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Mains d'un mécanicien qui répare le moteur d'une voiture",
+          "ar": "يدا ميكانيكي يصلح محرك سيارة"
+        },
+        "auteur": "Bembety",
+        "licence": "CC0",
+        "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mechanic_repairing_car_engine_1.jpg"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel"
+    },
+    {
+      "id": "agriculture",
+      "osm": [],
+      "fr": "Agriculture",
+      "fr_pl": "Agriculture",
+      "ar": "فلاحة",
+      "ar_pl": "الفلاحة",
+      "mots": "agriculture agricole élevage huile d'olive pépinière فلاحة زراعة تربية ماشية زيت زيتون",
+      "icone_tabler": "plant-2",
+      "photo": {
+        "fichier": "assets/metiers-photos/agriculture.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Photo d'illustration : fruits et légumes",
+          "ar": "صورة توضيحية: الخضر والغلال"
+        },
+        "auteur": "Casey Hugelfink",
+        "licence": "CC BY-SA 2.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=107376536"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel"
+    },
+    {
+      "id": "peche",
+      "osm": [],
+      "fr": "Pêche et produits de la mer",
+      "fr_pl": "Pêche et produits de la mer",
+      "ar": "صيد بحري",
+      "ar_pl": "الصيد البحري ومنتجات البحر",
+      "mots": "pêche poisson produits de la mer صيد بحري أسماك",
+      "icone_tabler": "fish",
+      "photo": {
+        "fichier": "assets/metiers-photos/peche.webp",
+        "largeur": 600,
+        "hauteur": 450,
+        "alt": {
+          "fr": "Photo d'illustration : poissonneries",
+          "ar": "صورة توضيحية: بائعو السمك"
+        },
+        "auteur": "Touzrimounir",
+        "licence": "CC BY-SA 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=36385074"
+      },
+      "organisme_aucun": "11/12/2026 : sociétés du registre du commerce (INNORPI / RNE), pas d'Ordre professionnel"
+    }
+  ],
+  "categories": [
+    {
+      "id": "commerce-gros",
+      "fr": "Commerce de gros et import-export",
+      "ar": "تجارة الجملة والتوريد والتصدير",
+      "metiers": [
+        "grossiste",
+        "grossiste-alimentaire",
+        "fournisseur",
+        "import-export",
+        "alimentation-generale",
+        "commerce-divers"
+      ]
+    },
+    {
+      "id": "industrie",
+      "fr": "Industrie et fabrication",
+      "ar": "الصناعة والتصنيع",
+      "metiers": [
+        "industrie",
+        "textile-habillement",
+        "maintenance-industrielle",
+        "materiel-medical",
+        "cosmetique-parfumerie",
+        "meubles",
+        "commerce-vetements"
+      ]
+    },
+    {
+      "id": "construction",
+      "fr": "Construction et immobilier",
+      "ar": "البناء والعقارات",
+      "metiers": [
+        "entreprise-btp",
+        "promoteur-immobilier",
+        "materiaux-quincaillerie",
+        "travaux-electricite"
+      ]
+    },
+    {
+      "id": "services",
+      "fr": "Services aux entreprises",
+      "ar": "خدمات للمؤسسات",
+      "metiers": [
+        "nettoyage",
+        "transport-marchandises",
+        "centre-appel",
+        "conseil",
+        "publicite-evenementiel",
+        "entretien-vehicules"
+      ]
+    },
+    {
+      "id": "agriculture",
+      "fr": "Agriculture et pêche",
+      "ar": "الفلاحة والصيد البحري",
+      "metiers": [
+        "agriculture",
+        "peche"
+      ]
+    }
+  ],
+  "fiches_sans_page": [
+    "off-innorpi-"
+  ],
+  "liens": [],
+  "inscriptions_ouvertes": false,
+  "pro": {
+    "prix_premiere_annee": 29,
+    "prix_an": 59,
+    "inpdp_accord": "Accord de l'INPDP obtenu par Ahmed le 06/10/2026 (contact direct)",
+    "autres_paiements": [
+      {
+        "nom": "D17",
+        "detail": "24 321 390",
+        "android": "https://play.google.com/store/apps/details?id=tn.mobipost",
+        "iphone": "https://apps.apple.com/tn/app/digipostbank-d17/id1475640303"
+      },
+      {
+        "nom": "IZI",
+        "detail": "24 321 390",
+        "android": "https://play.google.com/store/apps/details?id=tn.izi.consumer",
+        "iphone": "https://apps.apple.com/tn/app/izi/id1603653941"
+      }
+    ],
+    "whatsapp_preuve": "24321390"
+  },
+  "goatcounter": "https://prix-eaux-tunisie.goatcounter.com",
+  "formspree": "https://formspree.io/f/mwlpakqj",
+  "annuaires_lies": [
+    {
+      "url": "https://pros.clicvia.com/",
+      "depot": "professionnels-tunisie",
+      "metiers": [],
+      "fr": "Artisans, commerces et services",
+      "ar": "الحرفيون والمحلات والخدمات",
+      "mots": "artisan plombier électricien menuisier médecin dentiste garage restaurant"
+    }
+  ],
+  "photo": {
+    "fichier": "assets/photo-accueil.webp",
+    "largeur": 900,
+    "hauteur": 675,
+    "alt": {
+      "fr": "Conteneurs de marchandises empilés dans un port",
+      "ar": "حاويات بضائع مكدسة في ميناء"
+    },
+    "auteur": "AgainErick",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2014_-_4.jpg",
+    "preuve": "annuaires/preuves/2026-12-11/entreprises-tunisie__Shipping_container_stacks_-_Port_of_Rotterdam_-_2014_-_4.jpg_page.html"
+  },
+  "og_photo": "assets/metiers-photos/fournisseur.webp",
+  "og_image": "og-image-v1.jpg",
+  "hebergement": {
+    "type": "cloudflare-pages",
+    "projet": "entreprises-tunisie",
+    "compte": "2b9e893788bcf7a437b8f9562e01f00a"
+  },
+  "ensemble": {
+    "fr_pl": "entreprises",
+    "ar_pl": "شركة"
+  }
+}

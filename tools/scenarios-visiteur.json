@@ -1,0 +1,137 @@
+[
+ {
+  "page": "",
+  "nom": "recherche par nom (« ABC Audit et conseil ») : la fiche et son téléphone s'affichent",
+  "etapes": [
+   {
+    "sel": "#recherche",
+    "valeur": "ABC Audit et conseil"
+   }
+  ],
+  "lire": ".fiche-carte:not([hidden]) .fc-tel"
+ },
+ {
+  "page": "",
+  "nom": "recherche par nom + gouvernorat (Ariana) : nombre de résultats",
+  "etapes": [
+   {
+    "sel": "#choix-g",
+    "valeur": "ariana"
+   },
+   {
+    "sel": "#recherche",
+    "valeur": "ABC Audit et conseil"
+   }
+  ],
+  "lire": "#compte",
+  "groupe": "gouvernorat",
+  "ordre": 1,
+  "croissant": true
+ },
+ {
+  "page": "",
+  "nom": "recherche par gouvernorat (Ariana) : nombre de résultats",
+  "etapes": [
+   {
+    "sel": "#choix-g",
+    "valeur": "ariana"
+   }
+  ],
+  "lire": "#compte",
+  "groupe": "gouvernorat",
+  "ordre": 2,
+  "croissant": true
+ },
+ {
+  "page": "",
+  "nom": "accueil sans filtre : nombre total de fiches",
+  "lire": "#compte",
+  "groupe": "gouvernorat",
+  "ordre": 3,
+  "croissant": true
+ },
+ {
+  "page": "metier/commerce-divers/ariana/",
+  "nom": "métier (Sociétés de commerce) + gouvernorat (Ariana) : nombre de résultats",
+  "lire": "#compte",
+  "groupe": "metier",
+  "ordre": 1,
+  "croissant": true
+ },
+ {
+  "page": "metier/commerce-divers/",
+  "nom": "métier (Sociétés de commerce) dans toute la Tunisie (page du métier) : nombre de résultats",
+  "lire": "#compte",
+  "groupe": "metier",
+  "ordre": 2,
+  "croissant": true
+ },
+ {
+  "page": "",
+  "nom": "accueil sans filtre (métiers) : nombre total de fiches",
+  "lire": "#compte",
+  "groupe": "metier",
+  "ordre": 3,
+  "croissant": true
+ },
+ {
+  "page": "",
+  "nom": "catégorie (Commerce de gros et import-export) puis métier (Sociétés de commerce) : nombre de résultats",
+  "etapes": [
+   {
+    "sel": "#choix-cat",
+    "valeur": "commerce-gros"
+   },
+   {
+    "sel": "#choix-m",
+    "valeur": "commerce-divers"
+   }
+  ],
+  "lire": "#compte",
+  "groupe": "categorie",
+  "ordre": 1,
+  "croissant": true
+ },
+ {
+  "page": "",
+  "nom": "catégorie (Commerce de gros et import-export) : nombre de résultats",
+  "etapes": [
+   {
+    "sel": "#choix-cat",
+    "valeur": "commerce-gros"
+   }
+  ],
+  "lire": "#compte",
+  "groupe": "categorie",
+  "ordre": 2,
+  "croissant": true
+ },
+ {
+  "page": "",
+  "nom": "accueil sans filtre (catégories) : nombre total de fiches",
+  "lire": "#compte",
+  "groupe": "categorie",
+  "ordre": 3,
+  "croissant": true
+ },
+ {
+  "page": "gouvernorat/ariana/",
+  "nom": "page du gouvernorat (Ariana) : nombre de fiches affiché",
+  "lire": ".hero .intro"
+ },
+ {
+  "page": "fiche/osm-n12826129201/",
+  "nom": "fiche d'un professionnel (ABC Audit et conseil) : bouton « Appeler » avec le numéro",
+  "lire": ".fiche a[data-clic=\"tel\"]"
+ },
+ {
+  "page": "metier/commerce-divers/ariana/",
+  "nom": "page « Sociétés de commerce à Ariana » : nombre de fiches affiché",
+  "lire": ".hero .intro"
+ },
+ {
+  "page": "ar/",
+  "nom": "accueil en arabe (page ar/, une adresse par langue) : page lisible, nombre de résultats",
+  "lire": "#compte"
+ }
+]

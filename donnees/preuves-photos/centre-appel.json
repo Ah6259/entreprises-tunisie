@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-11",
+ "titre": "File:Aspect Tel-set telephone call centre.jpg",
+ "page": "https://commons.wikimedia.org/wiki/File:Aspect_Tel-set_telephone_call_centre.jpg",
+ "reponse_api": {
+  "batchcomplete": "",
+  "query": {
+   "pages": {
+    "12363644": {
+     "pageid": 12363644,
+     "ns": 6,
+     "title": "File:Aspect Tel-set telephone call centre.jpg",
+     "imagerepository": "local",
+     "imageinfo": [
+      {
+       "size": 811823,
+       "width": 1535,
+       "height": 1112,
+       "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Aspect_Tel-set_telephone_call_centre.jpg/1280px-Aspect_Tel-set_telephone_call_centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "thumbwidth": 1200,
+       "thumbheight": 869,
+       "responsiveUrls": {
+        "2": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Aspect_Tel-set_telephone_call_centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+       },
+       "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Aspect_Tel-set_telephone_call_centre.jpg/1280px-Aspect_Tel-set_telephone_call_centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1200,
+        "height": 869,
+        "srcset": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Aspect_Tel-set_telephone_call_centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+       },
+       "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Aspect_Tel-set_telephone_call_centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+       "descriptionurl": "https://commons.wikimedia.org/wiki/File:Aspect_Tel-set_telephone_call_centre.jpg",
+       "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/12363644",
+       "extmetadata": {
+        "DateTime": {
+         "value": "2010-12-18 08:14:22",
+         "source": "mediawiki-metadata",
+         "hidden": ""
+        },
+        "ObjectName": {
+         "value": "Aspect Tel-set telephone call centre",
+         "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+         "value": 1.2,
+         "source": "extension",
+         "hidden": ""
+        },
+        "Categories": {
+         "value": "Taken with Nikon Coolpix 4600|Telecommunications equipment|Call centres|Telephones in Florida|Self-published work|Push-button telephones",
+         "source": "commons-categories",
+         "hidden": ""
+        },
+        "Assessments": {
+         "value": "",
+         "source": "commons-categories",
+         "hidden": ""
+        },
+        "ImageDescription": {
+         "value": "Photograph of an Aspect Tel-Set telephone in a call center in Lakeland, Florida. Note: No handset, the operator plugs his/her headset into the phone directly. Buttons include (starting top left): <i>Hold, Transfer, Conference, Mic, Ready (Lit), Release (hang up), Wrap-Up (time after call to 'wrap-up' tasks, administrator defined time limit), Dial Pad 0-9, *, #, enter, return), Outside Line 1, Outside Line 2, Inside Line, Vol up, Supervisor (programmable to call supervisor), Messages, Help, Vol down.</i> At very top are <i>softkeys</i> for selecting items on screen as well as Left-Right buttons. There also are software based versions of this phone, the Aspect WinSet.",
+         "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+         "value": "December 27, 2005 - 22:49:48 EDT (UTC -4)",
+         "source": "commons-desc-page"
+        },
+        "Credit": {
+         "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+         "source": "commons-desc-page"
+        },
+        "Artist": {
+         "value": "<a href=\"//commons.wikimedia.org/wiki/User:Petiatil\" title=\"User:Petiatil\">Petiatil</a>",
+         "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+         "value": "CC BY-SA 3.0",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "UsageTerms": {
+         "value": "Creative Commons Attribution-Share Alike 3.0",
+         "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+         "value": "true",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "LicenseUrl": {
+         "value": "https://creativecommons.org/licenses/by-sa/3.0",
+         "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+         "value": "True",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "Restrictions": {
+         "value": "",
+         "source": "commons-desc-page",
+         "hidden": ""
+        },
+        "License": {
+         "value": "cc-by-sa-3.0",
+         "source": "commons-templates",
+         "hidden": ""
+        }
+       }
+      }
+     ]
+    }
+   }
+  }
+ }
+}
