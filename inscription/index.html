@@ -27,11 +27,11 @@
 <meta name="theme-color" content="#1F4E79">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&amp;family=Noto+Kufi+Arabic:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=18fee61048">
-<link rel="stylesheet" href="../assets/couleurs.css?v=18fee61048">
-<script defer src="../assets/conf.js?v=18fee61048"></script>
-<script defer src="../assets/page.js?v=18fee61048"></script>
-<script defer src="../assets/annuaire.js?v=18fee61048"></script>
+<link rel="stylesheet" href="../assets/style.css?v=478b7e2374">
+<link rel="stylesheet" href="../assets/couleurs.css?v=478b7e2374">
+<script defer src="../assets/conf.js?v=478b7e2374"></script>
+<script defer src="../assets/page.js?v=478b7e2374"></script>
+<script defer src="../assets/annuaire.js?v=478b7e2374"></script>
 
 <script data-goatcounter="https://prix-eaux-tunisie.goatcounter.com/count" defer src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -78,10 +78,10 @@
       <a class="btn vert" href="https://wa.me/21624321390?text=Bonjour%2C%20voici%20la%20preuve%20de%20paiement%20de%20la%20formule%20Pro%20pour%20%3A%20" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 19z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1-1.5 2 1-.5 1.5c-3 0-7-4-7-7l1.5-.5 1 2z"/></svg><span data-l="fr">Envoyer la preuve de paiement par WhatsApp</span><span data-l="ar">أرسل إثبات الدفع عبر واتساب</span></a>
       <p class="petit"><span data-l="fr">Le paiement se fait seulement après le mois gratuit. Envoyez ensuite la preuve du paiement par WhatsApp ; une facture vous est adressée.</span><span data-l="ar">يتم الدفع فقط بعد الشهر المجاني. أرسل بعد ذلك إثبات الدفع عبر واتساب؛ تُرسل إليك فاتورة.</span></p>
       </details>
-      <p class="petit"><strong><span data-l="fr">Inscriptions Pro : ouverture prochaine.</span><span data-l="ar">تسجيل Pro: يُفتح قريبًا.</span></strong></p>
+      <a class="btn" href="#pro" data-formule="pro"><span data-l="fr">Je m'inscris : 1er mois gratuit</span><span data-l="ar">أسجّل: الشهر الأول مجاني</span></a>
     </div>
   </section>
-  <p class="note"><span data-l="fr">La vérification des fiches et la formule Pro ouvriront bientôt. En attendant, vous pouvez déjà demander gratuitement l'ajout ou la correction d'une fiche.</span><span data-l="ar">توثيق البطاقات وصيغة Pro سيُفتحان قريبًا. في الأثناء يمكنك طلب إضافة بطاقة أو تصحيحها مجانًا.</span></p>
+  
   <section class="carte" id="pro">
     <h2><span data-l="fr">Ajouter ou corriger une fiche (gratuit)</span><span data-l="ar">إضافة بطاقة أو تصحيحها (مجانًا)</span></h2>
     <form class="formulaire" data-envoi="demande" action="https://formspree.io/f/mwlpakqj" method="POST">
@@ -98,7 +98,17 @@
       <select id="d-g" name="gouvernorat"><option value="Ariana" data-ar="أريانة">Ariana</option><option value="Béja" data-ar="باجة">Béja</option><option value="Ben Arous" data-ar="بن عروس">Ben Arous</option><option value="Bizerte" data-ar="بنزرت">Bizerte</option><option value="Gabès" data-ar="قابس">Gabès</option><option value="Gafsa" data-ar="قفصة">Gafsa</option><option value="Jendouba" data-ar="جندوبة">Jendouba</option><option value="Kairouan" data-ar="القيروان">Kairouan</option><option value="Kasserine" data-ar="القصرين">Kasserine</option><option value="Kébili" data-ar="قبلي">Kébili</option><option value="Le Kef" data-ar="الكاف">Le Kef</option><option value="Mahdia" data-ar="المهدية">Mahdia</option><option value="La Manouba" data-ar="منوبة">La Manouba</option><option value="Médenine" data-ar="مدنين">Médenine</option><option value="Monastir" data-ar="المنستير">Monastir</option><option value="Nabeul" data-ar="نابل">Nabeul</option><option value="Sfax" data-ar="صفاقس">Sfax</option><option value="Sidi Bouzid" data-ar="سيدي بوزيد">Sidi Bouzid</option><option value="Siliana" data-ar="سليانة">Siliana</option><option value="Sousse" data-ar="سوسة">Sousse</option><option value="Tataouine" data-ar="تطاوين">Tataouine</option><option value="Tozeur" data-ar="توزر">Tozeur</option><option value="Tunis" data-ar="تونس">Tunis</option><option value="Zaghouan" data-ar="زغوان">Zaghouan</option></select>
       <fieldset class="champs-ajout" id="champs-ajout">
         <legend><span data-l="fr">Toutes les informations de la fiche (obligatoire pour un ajout : une fiche incomplète n'est pas publiée)</span><span data-l="ar">كل معلومات البطاقة (إجبارية للإضافة: البطاقة الناقصة لا تُنشر)</span></legend>
-        
+        <label class="case case-moi"><input type="checkbox" name="mon_etablissement" value="oui" id="d-moi"> <span><strong><span data-l="fr">C'est mon établissement</span><span data-l="ar">هذه مؤسستي</span></strong> <span data-l="fr">(fiche vérifiée, formule Pro possible)</span><span data-l="ar">(بطاقة موثّقة، مع إمكانية صيغة Pro)</span></span></label>
+        <fieldset class="choix-pro" id="choix-pro" disabled hidden>
+          <fieldset class="choix-action">
+          <legend><span data-l="fr">Formule choisie</span><span data-l="ar">الصيغة المختارة</span></legend>
+          <label><input type="radio" name="formule" value="gratuite" checked> <span data-l="fr">Fiche gratuite vérifiée</span><span data-l="ar">بطاقة مجانية موثّقة</span></label>
+          <label><input type="radio" name="formule" value="pro"> <span data-l="fr">Formule Pro : 1er mois gratuit, puis </span><span data-l="ar">صيغة Pro: الشهر الأول مجاني، ثم </span><span data-l="fr">29 DT la 1re année, puis 59 DT/an</span><span data-l="ar">⁦29⁩ د.ت السنة الأولى، ثم ⁦59⁩ د.ت في السنة</span></label>
+          </fieldset>
+          <label for="d-desc"><span data-l="fr">Présentation et spécialités (facultatif, formule Pro)</span><span data-l="ar">التقديم والاختصاصات (اختياري، صيغة Pro)</span></label>
+          <textarea id="d-desc" name="presentation" maxlength="800" rows="4"></textarea>
+          <label class="case"><input type="checkbox" name="conditions" value="oui" required> <span data-l="fr">J'accepte les <a href="../conditions/">conditions</a>.</span><span data-l="ar">أوافق على <a href="../conditions/">الشروط</a>.</span></label>
+        </fieldset>
         <label for="d-nom-ar"><span data-l="fr">Nom en arabe (facultatif)</span><span data-l="ar">الاسم بالعربية (اختياري)</span></label>
         <input id="d-nom-ar" name="nom_arabe" maxlength="120" lang="ar" dir="rtl">
         <label for="d-metier"><span data-l="fr">Métier</span><span data-l="ar">المهنة</span></label>
@@ -144,7 +154,21 @@
       <p class="statut" role="status" aria-live="polite"></p>
       <p class="mention"><span data-l="fr">Vos coordonnées servent seulement à vérifier la demande ; elles ne sont pas publiées sans votre accord.</span><span data-l="ar">تُستعمل بياناتك للتثبت من الطلب فقط ولا تُنشر دون موافقتك.</span></p>
     </form>
-    
+        <div class="apres-pro" id="apres-pro" hidden>
+      <h3><span data-l="fr">Merci, votre inscription est bien reçue</span><span data-l="ar">شكرًا، وصلنا تسجيلك</span></h3>
+      <p><span data-l="fr">Dernière étape : ouvrez l'e-mail que nous venons de vous envoyer et touchez « Confirmer ma fiche et mon e-mail ». Votre fiche est publiée dans l'heure avec le badge « Vérifiée », puis vous recevez son lien. Pour la formule Pro, votre mois gratuit commence à la mise en ligne.</span><span data-l="ar">الخطوة الأخيرة: افتح الرسالة التي أرسلناها إليك للتو واضغط « أؤكد بطاقتي وبريدي ». تُنشر بطاقتك خلال ساعة مع شارة « موثّقة »، ثم يصلك رابطها. بالنسبة لصيغة Pro، يبدأ شهرك المجاني عند النشر.</span></p>
+      <p><span data-l="fr">Pour continuer la formule Pro après le mois gratuit (</span><span data-l="ar">لمواصلة صيغة Pro بعد الشهر المجاني (</span><span data-l="fr">29 DT la 1re année, puis 59 DT/an</span><span data-l="ar">⁦29⁩ د.ت السنة الأولى، ثم ⁦59⁩ د.ت في السنة</span><span data-l="fr">), payez par le moyen de votre choix, avec pour motif le nom de votre établissement :</span><span data-l="ar">)، ادفع بالوسيلة التي تختارها، مع ذكر اسم مؤسستك كسبب للدفع:</span></p>
+      <ol class="paie-etapes">
+        <li><span data-l="fr">Ouvrez l'application :</span><span data-l="ar">افتح التطبيق:</span> <span class="applis"><a class="appli-btn" href="https://play.google.com/store/apps/details?id=tn.mobipost" target="_blank" rel="noopener noreferrer"><img src="../assets/paiement/d17.png" alt="D17" width="44" height="44"></a><a class="appli-btn" href="https://play.google.com/store/apps/details?id=tn.izi.consumer" target="_blank" rel="noopener noreferrer"><img src="../assets/paiement/izi.png" alt="IZI" width="44" height="44"></a></span><br><span class="petit"><span data-l="fr">Sur iPhone :</span><span data-l="ar">على آيفون:</span> <a class="appli" href="https://apps.apple.com/tn/app/digipostbank-d17/id1475640303" target="_blank" rel="noopener noreferrer">D17</a> · <a class="appli" href="https://apps.apple.com/tn/app/izi/id1603653941" target="_blank" rel="noopener noreferrer">IZI</a></span></li>
+        <li><span data-l="fr">Dans D17 : « Transfert d’argent » puis « Transfert rapide ». Dans IZI : « Transfert ». Tapez le numéro</span><span data-l="ar">في D17: « تحويل الأموال » ثم « التحويل السريع ». في IZI: « تحويل ». أدخل الرقم</span> <strong><bdi dir="ltr">24 321 390</bdi></strong>.<br><span data-l="fr">Montant :</span><span data-l="ar">المبلغ:</span> <strong><span data-l="fr">29 DT la 1re année, puis 59 DT/an</span><span data-l="ar">⁦29⁩ د.ت السنة الأولى، ثم ⁦59⁩ د.ت في السنة</span></strong><details class="aide-transfert"><summary title="Voir comment faire" aria-label="Voir comment faire">?</summary><div class="aide-images"><figure><img src="../assets/paiement/transfert-d17.svg" alt="Exemple D17 : Transfert rapide, numéro 24 321 390, montant, Envoyer" width="240" height="300" loading="lazy"><figcaption>D17</figcaption></figure><figure><img src="../assets/paiement/transfert-izi.svg" alt="Exemple IZI : Transfert, montant, numéro 24 321 390, Suivant" width="240" height="300" loading="lazy"><figcaption>IZI</figcaption></figure></div></details></li>
+        <li><span data-l="fr">Motif :</span><span data-l="ar">سبب الدفع:</span> <strong><span data-l="fr">le nom de votre établissement</span><span data-l="ar">اسم مؤسستك</span></strong>. <span data-l="fr">Puis envoyez la capture du paiement par WhatsApp (bouton vert).</span><span data-l="ar">ثم أرسل لقطة الدفع عبر واتساب (الزر الأخضر).</span></li>
+      </ol>
+      
+      <p class="paie-confiance"><span data-l="fr">Vous payez directement dans l'application officielle de La Poste Tunisienne (D17) ou de Zitouna Paiement (IZI) : nous ne voyons jamais vos codes.</span><span data-l="ar">تدفع مباشرة في التطبيق الرسمي للبريد التونسي (D17) أو لزيتونة للدفع (IZI): لا نطّلع أبدًا على رموزك.</span></p>
+      <a class="btn vert" href="https://wa.me/21624321390?text=Bonjour%2C%20voici%20la%20preuve%20de%20paiement%20de%20la%20formule%20Pro%20pour%20%3A%20" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 19z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1-1.5 2 1-.5 1.5c-3 0-7-4-7-7l1.5-.5 1 2z"/></svg><span data-l="fr">Envoyer la preuve de paiement par WhatsApp</span><span data-l="ar">أرسل إثبات الدفع عبر واتساب</span></a>
+      <p><span data-l="fr">Après le mois gratuit, envoyez la preuve du paiement par WhatsApp. Une facture vous est adressée.</span><span data-l="ar">بعد الشهر المجاني، أرسل إثبات الدفع عبر واتساب. تُرسل إليك فاتورة.</span></p>
+    </div>
+
     <div class="apres-pro" id="apres-ajout" hidden>
       <h3><span data-l="fr">Merci, votre fiche gratuite est bien demandée</span><span data-l="ar">شكرًا، وصلنا طلب بطاقتك المجانية</span></h3>
       <p><span data-l="fr">Dernière étape : ouvrez l'e-mail que nous venons de vous envoyer et touchez « Confirmer ma fiche et mon e-mail ». Elle est publiée dans l'heure, puis vous recevez son lien.</span><span data-l="ar">الخطوة الأخيرة: افتح الرسالة التي أرسلناها إليك للتو واضغط « أؤكد بطاقتي وبريدي ». تُنشر خلال ساعة، ثم يصلك رابطها.</span></p>
@@ -164,7 +188,7 @@
       
       <p class="paie-confiance"><span data-l="fr">Vous payez directement dans l'application officielle de La Poste Tunisienne (D17) ou de Zitouna Paiement (IZI) : nous ne voyons jamais vos codes.</span><span data-l="ar">تدفع مباشرة في التطبيق الرسمي للبريد التونسي (D17) أو لزيتونة للدفع (IZI): لا نطّلع أبدًا على رموزك.</span></p>
       <a class="btn vert" href="https://wa.me/21624321390?text=Bonjour%2C%20voici%20la%20preuve%20de%20paiement%20de%20la%20formule%20Pro%20pour%20%3A%20" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 19z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1-1.5 2 1-.5 1.5c-3 0-7-4-7-7l1.5-.5 1 2z"/></svg><span data-l="fr">Envoyer la preuve de paiement par WhatsApp</span><span data-l="ar">أرسل إثبات الدفع عبر واتساب</span></a>
-      <p class="petit"><span data-l="fr">Inscriptions Pro : ouverture prochaine, nous vous préviendrons.</span><span data-l="ar">تسجيل Pro: يُفتح قريبًا وسنعلمك.</span></p>
+      <a class="btn btn-pro" href="#pro" data-formule="pro"><span data-l="fr">Passer à la formule Pro : 1er mois gratuit</span><span data-l="ar">المرور إلى صيغة Pro: الشهر الأول مجاني</span></a>
     </div>
   </section>
 </main>
