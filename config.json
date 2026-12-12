@@ -723,7 +723,7 @@
     "off-innorpi-"
   ],
   "liens": [],
-  "inscriptions_ouvertes": false,
+  "inscriptions_ouvertes": true,
   "pro": {
     "prix_premiere_annee": 29,
     "prix_an": 59,
