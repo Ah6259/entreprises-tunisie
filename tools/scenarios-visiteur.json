@@ -1,26 +1,26 @@
 [
  {
   "page": "",
-  "nom": "recherche par nom (« ABC Audit et conseil ») : la fiche et son téléphone s'affichent",
+  "nom": "recherche par nom (« 2M CONFECTION ») : la fiche et son téléphone s'affichent",
   "etapes": [
    {
     "sel": "#recherche",
-    "valeur": "ABC Audit et conseil"
+    "valeur": "2M CONFECTION"
    }
   ],
   "lire": ".fiche-carte:not([hidden]) .fc-tel"
  },
  {
   "page": "",
-  "nom": "recherche par nom + gouvernorat (Ariana) : nombre de résultats",
+  "nom": "recherche par nom + gouvernorat (Mahdia) : nombre de résultats",
   "etapes": [
    {
     "sel": "#choix-g",
-    "valeur": "ariana"
+    "valeur": "mahdia"
    },
    {
     "sel": "#recherche",
-    "valeur": "ABC Audit et conseil"
+    "valeur": "2M CONFECTION"
    }
   ],
   "lire": "#compte",
@@ -30,11 +30,11 @@
  },
  {
   "page": "",
-  "nom": "recherche par gouvernorat (Ariana) : nombre de résultats",
+  "nom": "recherche par gouvernorat (Mahdia) : nombre de résultats",
   "etapes": [
    {
     "sel": "#choix-g",
-    "valeur": "ariana"
+    "valeur": "mahdia"
    }
   ],
   "lire": "#compte",
@@ -51,16 +51,16 @@
   "croissant": true
  },
  {
-  "page": "metier/commerce-divers/ariana/",
-  "nom": "métier (Sociétés de commerce) + gouvernorat (Ariana) : nombre de résultats",
+  "page": "metier/textile-habillement/mahdia/",
+  "nom": "métier (Textile et habillement) + gouvernorat (Mahdia) : nombre de résultats",
   "lire": "#compte",
   "groupe": "metier",
   "ordre": 1,
   "croissant": true
  },
  {
-  "page": "metier/commerce-divers/",
-  "nom": "métier (Sociétés de commerce) dans toute la Tunisie (page du métier) : nombre de résultats",
+  "page": "metier/textile-habillement/",
+  "nom": "métier (Textile et habillement) dans toute la Tunisie (page du métier) : nombre de résultats",
   "lire": "#compte",
   "groupe": "metier",
   "ordre": 2,
@@ -76,15 +76,15 @@
  },
  {
   "page": "",
-  "nom": "catégorie (Commerce de gros et import-export) puis métier (Sociétés de commerce) : nombre de résultats",
+  "nom": "catégorie (Industrie et fabrication) puis métier (Textile et habillement) : nombre de résultats",
   "etapes": [
    {
     "sel": "#choix-cat",
-    "valeur": "commerce-gros"
+    "valeur": "industrie"
    },
    {
     "sel": "#choix-m",
-    "valeur": "commerce-divers"
+    "valeur": "textile-habillement"
    }
   ],
   "lire": "#compte",
@@ -94,11 +94,11 @@
  },
  {
   "page": "",
-  "nom": "catégorie (Commerce de gros et import-export) : nombre de résultats",
+  "nom": "catégorie (Industrie et fabrication) : nombre de résultats",
   "etapes": [
    {
     "sel": "#choix-cat",
-    "valeur": "commerce-gros"
+    "valeur": "industrie"
    }
   ],
   "lire": "#compte",
@@ -115,18 +115,18 @@
   "croissant": true
  },
  {
-  "page": "gouvernorat/ariana/",
-  "nom": "page du gouvernorat (Ariana) : nombre de fiches affiché",
+  "page": "gouvernorat/mahdia/",
+  "nom": "page du gouvernorat (Mahdia) : nombre de fiches affiché",
   "lire": ".hero .intro"
  },
  {
-  "page": "fiche/osm-n12826129201/",
-  "nom": "fiche d'un professionnel (ABC Audit et conseil) : bouton « Appeler » avec le numéro",
+  "page": "fiche/off-apii-ac3478d6/",
+  "nom": "fiche d'un professionnel (2M CONFECTION) : bouton « Appeler » avec le numéro",
   "lire": ".fiche a[data-clic=\"tel\"]"
  },
  {
-  "page": "metier/commerce-divers/ariana/",
-  "nom": "page « Sociétés de commerce à Ariana » : nombre de fiches affiché",
+  "page": "metier/textile-habillement/mahdia/",
+  "nom": "page « Textile et habillement à Mahdia » : nombre de fiches affiché",
   "lire": ".hero .intro"
  },
  {
