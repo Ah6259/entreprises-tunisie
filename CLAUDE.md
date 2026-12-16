@@ -275,3 +275,5 @@ Répondre à Ahmed **en français**, simplement. Règles communes : `../../regle
   `importer_annuaires.py` lit aussi les morceaux des autres annuaires. Tests qui bloquent : `tools/test_manuels.py` (robots tests et maj ; aucun
   morceau > 40 Mo) et « § 84 : aucun fichier de données > 40 Mo » de test_site.mjs. maj.yml enregistre le dossier.
 
+
+- **16/12/2026 — carte des établissements** (moteur commun, ANN.CARTE) : page `carte/` + `ar/carte/` avec chaque fiche qui a une vraie position (OpenStreetMap ou position choisie par l'établissement) ; Leaflet local et positions chargés au 1er geste ; fiches sans position jamais placées (comptées sur la page). Détail : CLAUDE.md du moteur.
