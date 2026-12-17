@@ -6354,6 +6354,22 @@
    "osm": "https://www.openstreetmap.org/node/11119608432"
   },
   {
+   "id": "osm-n2026500999",
+   "source": "osm",
+   "metier": "commerce-divers",
+   "nom": "بسنز تكنلجي",
+   "nom_ar": "بسنز تكنلجي",
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": "bis 2-6",
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.707119,
+   "lon": 10.408334,
+   "osm": "https://www.openstreetmap.org/node/2026500999"
+  },
+  {
    "id": "osm-w1200850801",
    "source": "osm",
    "metier": "industrie",
