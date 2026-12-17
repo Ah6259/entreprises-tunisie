@@ -21,6 +21,20 @@
     "fr": "Annuaire gratuit des entreprises en Tunisie : grossistes, grossistes alimentaires, fournisseurs, import-export, industrie, BTP et services. Adresse du siège et itinéraire, gouvernorat par gouvernorat, d'après le registre du commerce. Sans inscription.",
     "ar": "دليل مجاني للشركات في تونس: تجار الجملة، تجار الجملة للمواد الغذائية، المزودون، التوريد والتصدير، الصناعة، البناء والخدمات. عنوان المقر والطريق، ولاية بولاية، حسب السجل التجاري. دون تسجيل."
   },
+  "titre_court": {
+    "fr": [
+      "Annuaire des entreprises Tunisie :",
+      "grossistes, fournisseurs"
+    ],
+    "ar": [
+      "دليل الشركات في تونس:",
+      "تجار الجملة والمزودون"
+    ]
+  },
+  "intro_courte": {
+    "fr": "Annuaire gratuit des entreprises : grossistes, fournisseurs, import-export, industrie et BTP",
+    "ar": "دليل مجاني للشركات: تجار الجملة، المزودون، التوريد والتصدير، الصناعة والبناء، حسب السجل التجاري"
+  },
   "description": "Annuaire gratuit des entreprises en Tunisie : grossistes, fournisseurs, import-export, industrie, BTP. Adresse et itinéraire par gouvernorat.",
   "couleur": "#1F4E79",
   "couleur_fonce": "#143553",
