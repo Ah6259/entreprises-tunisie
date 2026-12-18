@@ -1,6 +1,6 @@
 {
  "https://pros.clicvia.com/": {
-  "maj": "2026-12-17",
+  "maj": "2026-12-18",
   "metiers": {
    "agence-immobiliere": 456,
    "agence-voyage": 1015,
@@ -18,10 +18,11 @@
    "boulangerie": 305,
    "bureau-etudes": 3105,
    "cadeaux-artisanat": 535,
-   "cafe": 689,
+   "cafe": 691,
    "carrossier": 1,
    "centre-commercial": 14,
-   "centre-formation": 1722,
+   "centre-formation": 1723,
+   "centre-medical": 1,
    "chaussures": 11,
    "climatisation": 3,
    "clinique": 60,
@@ -29,13 +30,15 @@
    "concessionnaire": 16,
    "cordonnier": 10,
    "cosmetique-parfumerie": 27,
-   "couturier": 15,
+   "cours-soutien": 2,
+   "couturier": 16,
    "creche": 32,
    "decoration": 15,
    "demenagement": 2,
    "dentiste": 3965,
    "diagnostic-auto": 3,
-   "ecole-privee": 1,
+   "ecole-musique": 5,
+   "ecole-privee": 4,
    "electricien": 456,
    "electromenager": 10,
    "electronique": 19,
@@ -45,9 +48,10 @@
    "fast-food": 70,
    "fleuriste": 7,
    "fruits-secs": 13,
-   "grossiste": 3269,
+   "grossiste": 3271,
+   "hammam": 2,
    "hopital": 62,
-   "hotel": 4,
+   "hotel": 62,
    "imprimerie-photocopie": 7,
    "informatique": 6934,
    "instruments-musique": 7,
@@ -73,6 +77,7 @@
    "pieces-occasion": 3,
    "plombier": 70,
    "pneus": 4,
+   "poissonnerie": 2,
    "pressing": 8,
    "primeur": 7,
    "publicite-evenementiel": 5,
@@ -89,6 +94,6 @@
    "vetements": 95,
    "veterinaire": 15
   },
-  "total": 48200
+  "total": 48279
  }
 }
