@@ -2,7 +2,7 @@
  "https://pros.clicvia.com/": {
   "maj": "2026-12-18",
   "metiers": {
-   "agence-immobiliere": 456,
+   "agence-immobiliere": 455,
    "agence-voyage": 1015,
    "aluminium-vitrerie": 32,
    "animalerie": 7,
@@ -94,6 +94,6 @@
    "vetements": 95,
    "veterinaire": 15
   },
-  "total": 48279
+  "total": 48278
  }
 }

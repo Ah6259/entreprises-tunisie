@@ -1,11 +1,13 @@
 {
  "releve": {
   "morceaux_en_echec": [
-   "TN-33",
-   "TN-41",
-   "TN-43",
-   "TN-61",
-   "TN-71",
+   "TN-12",
+   "TN-13",
+   "TN-21",
+   "TN-32",
+   "TN-52",
+   "TN-53",
+   "TN-73",
    "TN-81"
   ],
   "panne_depuis": "2026-12-17",
