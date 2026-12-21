@@ -10041,6 +10041,22 @@
    "osm": "https://www.openstreetmap.org/node/7019673178"
   },
   {
+   "id": "osm-n14508410425",
+   "source": "osm",
+   "metier": "industrie",
+   "nom": "PREMECA",
+   "nom_ar": null,
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.725175,
+   "lon": 10.764815,
+   "osm": "https://www.openstreetmap.org/node/14508410425"
+  },
+  {
    "id": "osm-n6964030460",
    "source": "osm",
    "metier": "commerce-divers",
