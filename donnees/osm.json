@@ -8441,6 +8441,22 @@
    "osm": "https://www.openstreetmap.org/way/664506590"
   },
   {
+   "id": "osm-w1548272795",
+   "source": "osm",
+   "metier": "industrie",
+   "nom": "ميكا سينوس بلاس - SINUS-MECA PLUS",
+   "nom_ar": "ميغا سينوس",
+   "gouvernorat": "monastir",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.61345,
+   "lon": 10.894631,
+   "osm": "https://www.openstreetmap.org/way/1548272795"
+  },
+  {
    "id": "osm-n5303391002",
    "source": "osm",
    "metier": "industrie",
