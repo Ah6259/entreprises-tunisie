@@ -146,6 +146,22 @@
    "osm": "https://www.openstreetmap.org/node/5352569936"
   },
   {
+   "id": "osm-n14254142822",
+   "source": "osm",
+   "metier": "commerce-divers",
+   "nom": "Cap Gemini",
+   "nom_ar": null,
+   "gouvernorat": "ariana",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.896339,
+   "lon": 10.187033,
+   "osm": "https://www.openstreetmap.org/node/14254142822"
+  },
+  {
    "id": "osm-n8686672167",
    "source": "osm",
    "metier": "commerce-divers",
@@ -224,6 +240,22 @@
    "lat": 36.853164,
    "lon": 10.20351,
    "osm": "https://www.openstreetmap.org/node/1037163465"
+  },
+  {
+   "id": "osm-n14254142824",
+   "source": "osm",
+   "metier": "commerce-divers",
+   "nom": "Docaposte",
+   "nom_ar": null,
+   "gouvernorat": "ariana",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.896338,
+   "lon": 10.186889,
+   "osm": "https://www.openstreetmap.org/node/14254142824"
   },
   {
    "id": "osm-n12358141321",
@@ -573,8 +605,8 @@
    "tel": null,
    "site": null,
    "horaires": null,
-   "lat": 36.896139,
-   "lon": 10.186295,
+   "lat": 36.896124,
+   "lon": 10.18631,
    "osm": "https://www.openstreetmap.org/node/8723369110"
   },
   {
@@ -1024,54 +1056,6 @@
    "lat": 36.893641,
    "lon": 10.186078,
    "osm": "https://www.openstreetmap.org/node/8723388930"
-  },
-  {
-   "id": "osm-n9825769302",
-   "source": "osm",
-   "metier": "industrie",
-   "nom": "Collecte de Lait Laabidi",
-   "nom_ar": null,
-   "gouvernorat": "beja",
-   "ville": null,
-   "adresse": null,
-   "tel": null,
-   "site": null,
-   "horaires": null,
-   "lat": 36.540741,
-   "lon": 9.398611,
-   "osm": "https://www.openstreetmap.org/node/9825769302"
-  },
-  {
-   "id": "osm-n9827528202",
-   "source": "osm",
-   "metier": "industrie",
-   "nom": "Société Tunisienne de Levure",
-   "nom_ar": null,
-   "gouvernorat": "beja",
-   "ville": null,
-   "adresse": null,
-   "tel": null,
-   "site": null,
-   "horaires": null,
-   "lat": 36.74056,
-   "lon": 9.194593,
-   "osm": "https://www.openstreetmap.org/node/9827528202"
-  },
-  {
-   "id": "osm-n6241704400",
-   "source": "osm",
-   "metier": "commerce-divers",
-   "nom": "ماستر ماد الكهربائية",
-   "nom_ar": "ماستر ماد الكهربائية",
-   "gouvernorat": "beja",
-   "ville": "وادي الزرقاء",
-   "adresse": null,
-   "tel": null,
-   "site": null,
-   "horaires": null,
-   "lat": 36.669648,
-   "lon": 9.440509,
-   "osm": "https://www.openstreetmap.org/node/6241704400"
   },
   {
    "id": "osm-n11124011723",
@@ -7735,6 +7719,22 @@
    "lat": 35.893265,
    "lon": 8.885888,
    "osm": "https://www.openstreetmap.org/way/279988579"
+  },
+  {
+   "id": "osm-n14063658858",
+   "source": "osm",
+   "metier": "industrie",
+   "nom": "Bio Algues Tunisie",
+   "nom_ar": null,
+   "gouvernorat": "mahdia",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 35.329112,
+   "lon": 11.03936,
+   "osm": "https://www.openstreetmap.org/node/14063658858"
   },
   {
    "id": "osm-n8205058752",
