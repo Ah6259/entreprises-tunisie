@@ -1,11 +1,7 @@
 {
  "releve": {
-  "morceaux_en_echec": [
-   "TN-22",
-   "TN-51",
-   "TN-61"
-  ],
-  "panne_depuis": "2026-12-17",
-  "reussi": "2026-12-17"
+  "morceaux_en_echec": null,
+  "panne_depuis": null,
+  "reussi": "2026-12-24"
  }
 }
