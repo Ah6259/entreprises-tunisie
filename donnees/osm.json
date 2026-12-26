@@ -8730,6 +8730,22 @@
    "osm": "https://www.openstreetmap.org/node/2759601295"
   },
   {
+   "id": "osm-n6669834526",
+   "source": "osm",
+   "metier": "commerce-divers",
+   "nom": "Your Team In Tunisia",
+   "nom_ar": null,
+   "gouvernorat": "nabeul",
+   "ville": "Hammamet",
+   "adresse": "40 Avenue Hédi Chaker",
+   "tel": null,
+   "site": "https://www.yourteamintunisia.com",
+   "horaires": "Mo-Fr 08:00-18:00",
+   "lat": 36.405533,
+   "lon": 10.610652,
+   "osm": "https://www.openstreetmap.org/node/6669834526"
+  },
+  {
    "id": "osm-w376387548",
    "source": "osm",
    "metier": "industrie",
@@ -10153,6 +10169,22 @@
    "lat": 34.892063,
    "lon": 10.761857,
    "osm": "https://www.openstreetmap.org/node/7019673178"
+  },
+  {
+   "id": "osm-n14508410425",
+   "source": "osm",
+   "metier": "industrie",
+   "nom": "PREMECA",
+   "nom_ar": null,
+   "gouvernorat": "sfax",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 34.725175,
+   "lon": 10.764815,
+   "osm": "https://www.openstreetmap.org/node/14508410425"
   },
   {
    "id": "osm-n6964030460",
