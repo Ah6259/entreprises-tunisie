@@ -2,8 +2,10 @@
  "apii": {
   "avance": "relevé en cours : 670 fiches lues sur 4470, suite au prochain passage",
   "en_cours": "31/12/2026",
+  "erreur": "https://www.tunisieindustrie.nat.tn/fr/dbi.asp?action=result&ident=3973 : <urlopen error timed out>",
   "essai_depuis": "2026-12-26",
   "nombre": 4468,
+  "panne": "01/01/2027",
   "reussi": "2026-12-12"
  },
  "innorpi": {
